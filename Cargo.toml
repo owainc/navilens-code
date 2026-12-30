@@ -13,7 +13,7 @@ crc = { version = "3.4.0" }
 
 
 [lints.rust]
-future_incompatible = "deny"
+future_incompatible = { level = "deny", priority = -1 }
 unsafe_code = "forbid"
 
 let_underscore_drop = "warn"
